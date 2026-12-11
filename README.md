@@ -57,5 +57,5 @@ La ejecución de un ciclo de pruebas, como lo hace un QA Tester antes de un rele
 
 ---
 
-Autor: **Juan Elías Rodríguez**, QA Tester Manual en formación.
+Autor: **Juan Elías Rodríguez**, QA Tester Manual certificado · Aprendiendo JavaScript rumbo a QA Automation.
 [LinkedIn](https://www.linkedin.com/in/juan-elias-rodriguez-in)
